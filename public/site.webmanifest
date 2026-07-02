@@ -1,0 +1,14 @@
+{
+  "name": "The Tribe Inn",
+  "short_name": "Tribe Inn",
+  "description": "A boutique mountain retreat in Rakchham, Sangla Valley, Kinnaur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF8F1",
+  "theme_color": "#22382C",
+  "icons": [
+    { "src": "/favicon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
