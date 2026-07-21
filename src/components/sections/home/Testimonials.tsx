@@ -4,6 +4,10 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function Testimonials() {
+  // Nothing to show until real guest reviews are supplied — render nothing
+  // rather than an empty grid or invented filler.
+  if (testimonials.items.length === 0) return null;
+
   return (
     <section className="bg-cream-light py-24 sm:py-32">
       <div className="container-wide">

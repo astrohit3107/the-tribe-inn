@@ -15,7 +15,7 @@ export const expeditionsHub = {
   eyebrow: "Experiences",
   title: "Experiences Beyond Stay",
   hero: {
-    id: "exp-hero",
+    id: "exp-hero", src: "/images/exp-hero.jpg",
     alt: "A guest looking out over the Sangla valley at first light",
     tone: "night",
     label: "Expeditions — hero banner",
@@ -75,8 +75,8 @@ const stargazing: Expedition = {
   shortDescription:
     "Telescopes, the naked-eye Milky Way and night-sky storytelling around a mountain bonfire.",
   accent: "teal",
-  hero: { id: "star-hero", alt: "The Milky Way arching over the peaks above Rakchham", tone: "night", label: "Night sky — hero" },
-  cardMedia: { id: "star-card", alt: "Stars over the Sangla valley", tone: "night", label: "Stargazing" },
+  hero: { id: "star-hero", src: "/images/star-hero.jpg", alt: "The Milky Way arching over the peaks above Rakchham", tone: "night", label: "Night sky — hero" },
+  cardMedia: { id: "star-card", src: "/images/star-card.jpg", alt: "Stars over the Sangla valley", tone: "night", label: "Stargazing" },
   intro: [
     "Rakchham sits far from the nearest city glow, high in a valley ringed by peaks. The result is a sky most people have never truly seen — a deep, velvet dark in which the Milky Way is not a rumour but a river of light you can trace from horizon to horizon.",
     "Our Stargazing Expedition is a guided journey into that sky. As night falls we gather away from every lamp, let our eyes adjust, and begin: constellations named and storied, planets found, deep-space objects pulled close through the telescope. It is equal parts science, wonder and quiet.",
@@ -123,10 +123,10 @@ const stargazing: Expedition = {
   duration: "~3.5 hours, after dark",
   difficulty: "Easy · suitable for everyone",
   gallery: [
-    { id: "star-g1", alt: "Milky Way over the valley", tone: "night", label: "Milky Way" },
-    { id: "star-g2", alt: "Telescope silhouette under stars", tone: "night", label: "Telescope" },
-    { id: "star-g3", alt: "Star trails above the peaks", tone: "night", label: "Star trails" },
-    { id: "star-g4", alt: "Bonfire under a starry sky", tone: "bark", label: "Bonfire" },
+    { id: "star-g1", src: "/images/star-g1.jpg", alt: "Milky Way over the valley", tone: "night", label: "Milky Way" },
+    { id: "star-g2", src: "/images/star-g2.jpg", alt: "Telescope silhouette under stars", tone: "night", label: "Telescope" },
+    { id: "star-g3", src: "/images/star-g3.jpg", alt: "Star trails above the peaks", tone: "night", label: "Star trails" },
+    { id: "star-g4", src: "/images/star-g4.jpg", alt: "Bonfire under a starry sky", tone: "bark", label: "Bonfire" },
   ],
   packages: [
     {
@@ -167,8 +167,8 @@ const yoga: Expedition = {
   shortDescription:
     "Sunrise yoga, breathwork, forest walks and a gentle digital detox in the Sangla valley.",
   accent: "forest",
-  hero: { id: "yoga-hero", alt: "Sunrise yoga on a terrace above the Sangla valley", tone: "forest", label: "Mountain sunrise — hero" },
-  cardMedia: { id: "yoga-card", alt: "Yoga at sunrise in the mountains", tone: "forest", label: "Yoga Retreat" },
+  hero: { id: "yoga-hero", src: "/images/yoga-hero.jpg", alt: "Sunrise yoga on a terrace above the Sangla valley", tone: "forest", label: "Mountain sunrise — hero" },
+  cardMedia: { id: "yoga-card", src: "/images/yoga-card.jpg", alt: "Yoga at sunrise in the mountains", tone: "forest", label: "Yoga Retreat" },
   intro: [
     "There is a kind of quiet you can only find above three thousand metres — a silence so complete it becomes its own presence. Our Yoga Retreat is built around that silence: a few slow days to breathe deeply, move gently, eat well, and let the mountains do what they do best.",
     "Each morning begins before the valley wakes. As the first light finds the peaks, we gather on the terrace for meditation and breathwork, then flow through a practice that meets you where you are — grounding, unhurried, guided. The air is thin and clean; every breath feels like it counts.",
@@ -221,10 +221,10 @@ const yoga: Expedition = {
   duration: "3–5 day retreats",
   difficulty: "Gentle · all levels",
   gallery: [
-    { id: "yoga-g1", alt: "Sunrise yoga on the terrace", tone: "forest", label: "Sunrise flow" },
-    { id: "yoga-g2", alt: "Meditation by the river", tone: "teal", label: "Riverside" },
-    { id: "yoga-g3", alt: "Forest walk", tone: "forest", label: "Forest walk" },
-    { id: "yoga-g4", alt: "Healthy mountain meal", tone: "cream", label: "Nourishment" },
+    { id: "yoga-g1", src: "/images/yoga-g1.jpg", alt: "Sunrise yoga on the terrace", tone: "forest", label: "Sunrise flow" },
+    { id: "yoga-g2", src: "/images/yoga-g2.jpg", alt: "Meditation by the river", tone: "teal", label: "Riverside" },
+    { id: "yoga-g3", src: "/images/yoga-g3.jpg", alt: "Forest walk", tone: "forest", label: "Forest walk" },
+    { id: "yoga-g4", src: "/images/yoga-g4.jpg", alt: "Healthy mountain meal", tone: "cream", label: "Nourishment" },
   ],
   packages: [
     {
@@ -265,8 +265,8 @@ const adventure: Expedition = {
   shortDescription:
     "Trekking, camping, off-road drives, river days and village walks across the Sangla valley.",
   accent: "bark",
-  hero: { id: "adv-hero", alt: "Trekkers on a high meadow trail above Rakchham", tone: "forest", label: "Adventure — hero" },
-  cardMedia: { id: "adv-card", alt: "Trekking in the Sangla valley", tone: "forest", label: "Adventure" },
+  hero: { id: "adv-hero", src: "/images/adv-hero.jpg", alt: "Trekkers on a high meadow trail above Rakchham", tone: "forest", label: "Adventure — hero" },
+  cardMedia: { id: "adv-card", src: "/images/adv-card.jpg", alt: "Trekking in the Sangla valley", tone: "forest", label: "Adventure" },
   intro: [
     "The Sangla valley is a playground for those who like their mountains up close. From The Tribe Inn, trails climb through deodar forest to high meadows and glacial streams; the Baspa river carves its way past ancient villages; and rough tracks lead to viewpoints few travellers ever reach. Our Adventure Expedition is your way into all of it.",
     "We build each journey around you and the season. Trek to alpine pastures and turn back by dusk, or push higher and camp beneath the peaks, falling asleep to the sound of the river and waking to frost on the tent. Days can be spent on foot, in the water, or bouncing along off-road tracks to hidden corners of Kinnaur.",
@@ -318,10 +318,10 @@ const adventure: Expedition = {
   duration: "Day trips to multi-day expeditions",
   difficulty: "Easy to challenging · you choose",
   gallery: [
-    { id: "adv-g1", alt: "High meadow trek", tone: "forest", label: "The trek" },
-    { id: "adv-g2", alt: "Camp beneath the peaks", tone: "night", label: "The camp" },
-    { id: "adv-g3", alt: "Baspa river day", tone: "teal", label: "The river" },
-    { id: "adv-g4", alt: "Kinnauri village walk", tone: "bark", label: "The village" },
+    { id: "adv-g1", src: "/images/adv-g1.jpg", alt: "High meadow trek", tone: "forest", label: "The trek" },
+    { id: "adv-g2", src: "/images/adv-g2.jpg", alt: "Camp beneath the peaks", tone: "night", label: "The camp" },
+    { id: "adv-g3", src: "/images/adv-g3.jpg", alt: "Baspa river day", tone: "teal", label: "The river" },
+    { id: "adv-g4", src: "/images/adv-g4.jpg", alt: "Kinnauri village walk", tone: "bark", label: "The village" },
   ],
   packages: [
     {

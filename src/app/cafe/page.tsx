@@ -1,20 +1,37 @@
 import type { Metadata } from "next";
-import { Instagram, Leaf } from "lucide-react";
-import { cafeHero, cafeIntro, menuSections } from "@/lib/content/cafe";
+import { Leaf } from "lucide-react";
+import { cafeGallery, cafeHero, cafeIntro, menuSections } from "@/lib/content/cafe";
 import { siteConfig } from "@/lib/site";
 import { Hero } from "@/components/sections/Hero";
 import { Media } from "@/components/ui/Media";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Button } from "@/components/ui/Button";
 import { BookingCTA } from "@/components/sections/BookingCTA";
+import { MasonryGallery } from "@/components/sections/MasonryGallery";
+import { InstagramSection } from "@/components/sections/InstagramSection";
+import { CoffeeExperience } from "@/components/sections/cafe/CoffeeExperience";
+import { FeaturedDishes } from "@/components/sections/cafe/FeaturedDishes";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "The Café — Osiya Café at The Tribe Inn",
+  title: "Tribe Osiya Café — Eat Local. Feel Tribal. | Rakchham, Kinnaur",
   description:
-    "Wood-fired mountain breakfasts, slow-cooked Himachali cuisine, mountain coffee and fireside dinners at Osiya Café, The Tribe Inn, Rakchham.",
+    "Wood-fired mountain breakfasts, traditional Kinnauri cooking, hand-pulled coffee and fireside dinners at Tribe Osiya Café in Rakchham, Sangla Valley.",
   alternates: { canonical: "/cafe" },
+  openGraph: {
+    title: "Tribe Osiya Café — Eat Local. Feel Tribal.",
+    description:
+      "Mountain food, made slow. Orchard-fresh, wood-fired and served where the valley meets the sky.",
+    url: "/cafe",
+    type: "website",
+    images: [{ url: "/images/cafe-hero.jpg", width: 2000, height: 1333, alt: "Tribe Osiya Café, Rakchham" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tribe Osiya Café — Eat Local. Feel Tribal.",
+    description: "Mountain food, made slow, in Rakchham, Sangla Valley.",
+    images: ["/images/cafe-hero.jpg"],
+  },
 };
 
 export default function CafePage() {
@@ -47,6 +64,10 @@ export default function CafePage() {
           </Reveal>
         </div>
       </section>
+
+      <CoffeeExperience />
+
+      <FeaturedDishes />
 
       {/* Menu sections */}
       <section className="bg-cream py-24 sm:py-32">
@@ -104,25 +125,23 @@ export default function CafePage() {
         </div>
       </section>
 
-      {/* Instagram callout */}
-      <section className="bg-cream-light py-20">
-        <div className="container-narrow text-center">
-          <Reveal>
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-forest/10 text-forest">
-              <Instagram className="h-6 w-6" />
-            </div>
-            <h2 className="mt-6 font-serif text-3xl text-forest-deep">Follow Osiya Café</h2>
-            <p className="mx-auto mt-3 max-w-md text-stone">
-              Daily specials, fresh bakes and the view from the terrace — see what&rsquo;s cooking.
-            </p>
-            <div className="mt-8">
-              <Button href={siteConfig.social.instagramCafe} external variant="ghost">
-                <Instagram className="h-4 w-4" /> @thetribe_osiyacafe
-              </Button>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      <MasonryGallery
+        items={cafeGallery}
+        eyebrow="The Café"
+        title="Wood, warmth and a long table"
+        intro="Inside Tribe Osiya Café — the room, the counter, and the people who fill it."
+        background="cream-light"
+      />
+
+      <InstagramSection
+        handle="thetribe_osiyacafe"
+        profileUrl={siteConfig.social.instagramCafe}
+        eyebrow="On Instagram"
+        title="Follow Tribe Osiya Café"
+        intro="Daily specials, fresh bakes and the view from the terrace — see what's cooking."
+        fallbackMedia={cafeGallery}
+        background="cream"
+      />
 
       <BookingCTA
         title="A Table Is Always Ready"

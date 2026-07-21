@@ -2,9 +2,11 @@
  * Home page content. All copy and media descriptors live here so the page
  * components stay presentational and the content is CMS-ready.
  *
- * NOTE ON IMAGERY: Per the brief, all photo areas are intentionally left blank
- * and rendered as labelled placeholders. To go live, replace each media
- * descriptor's placeholder with a real `src` (see components/ui/Media.tsx).
+ * NOTE ON IMAGERY: images are sourced by `scripts/fetch-images.py` and
+ * catalogued in `public/images/manifest.json`. Anything marked
+ * `"depicts": "property"` there is licensed stock standing in for the inn's
+ * own rooms/food and should be swapped for real photography before launch —
+ * just drop the replacement over the same filename.
  */
 
 import type { MediaPlaceholder } from "@/lib/images";
@@ -12,7 +14,7 @@ import type { MediaPlaceholder } from "@/lib/images";
 export const hero = {
   // [Hero Image] — Replace with original property image (wide cinematic dusk shot)
   media: {
-    id: "hero",
+    id: "hero", src: "/images/hero.jpg",
     alt: "The Tribe Inn at dusk with the Kinner Kailash range rising behind Rakchham village",
     tone: "night",
     label: "Hero — valley at blue hour",
@@ -39,7 +41,7 @@ export const about = {
   ],
   // Image placeholder — Replace with original property image (interior / orchard)
   media: {
-    id: "about",
+    id: "about", src: "/images/about.jpg",
     alt: "Warm wood-lined interior of a Tribe Inn room opening onto the Sangla valley",
     tone: "forest",
     label: "Rooms & orchard",
@@ -75,47 +77,45 @@ export const whyChooseUs: { eyebrow: string; title: string; intro: string; featu
   ],
 };
 
-export const testimonials = {
-  eyebrow: "Guest Stories",
-  title: "Loved by slow travellers",
-  items: [
-    {
-      quote:
-        "The most restful three days we've had in years. The silence, the food, the sky at night — we didn't want to leave.",
-      name: "Ananya & Rohan",
-      detail: "New Delhi · Stayed 3 nights",
-    },
-    {
-      quote:
-        "You feel like a guest in someone's mountain home, not a hotel. The bonfire evenings and the stargazing were unforgettable.",
-      name: "Meera Krishnan",
-      detail: "Bengaluru · Yoga Retreat",
-    },
-    {
-      quote:
-        "Rakchham is magic and The Tribe Inn is its warmest corner. Woke up to the mountains, slept under the Milky Way.",
-      name: "Daniel Weber",
-      detail: "Berlin · Solo traveller",
-    },
-    {
-      quote:
-        "Every meal was a highlight. Honest Himachali food, made with care. The team looked after us like family.",
-      name: "Farhan & Sana",
-      detail: "Mumbai · Anniversary stay",
-    },
-  ],
+export type Testimonial = {
+  /** The guest's own words, quoted verbatim. */
+  quote: string;
+  /** Name as the guest gave it. */
+  name: string;
+  /** e.g. "New Delhi · Stayed 3 nights" */
+  detail: string;
+  /** Where the review was left — helps guests trust it, and us verify it. */
+  source?: "Google" | "Booking.com" | "MakeMyTrip" | "TripAdvisor" | "Direct";
 };
 
-/** Masonry gallery — all frames blank per brief; replace with property images. */
+/**
+ * Guest testimonials.
+ *
+ * DELIBERATELY EMPTY. The previous four entries here were invented sample
+ * copy attributed to named individuals, which must never ship on a live
+ * booking site — a published review implies a real guest said it.
+ *
+ * To turn the section back on, paste in genuine reviews (Google, Booking.com,
+ * MakeMyTrip, or written permission from the guest). The Testimonials
+ * component hides itself entirely while this array is empty, so the homepage
+ * stays complete either way.
+ */
+export const testimonials: { eyebrow: string; title: string; items: Testimonial[] } = {
+  eyebrow: "Guest Stories",
+  title: "Loved by slow travellers",
+  items: [],
+};
+
+/** Masonry gallery for the home page. */
 export const gallery: MediaPlaceholder[] = [
-  { id: "g1", label: "Valley panorama", alt: "Panorama of Rakchham and the Baspa river valley", tone: "forest" },
-  { id: "g2", label: "Room interior", alt: "Wood-lined guest room at The Tribe Inn", tone: "cream" },
-  { id: "g3", label: "Night sky", alt: "The Milky Way over the Sangla valley", tone: "night" },
-  { id: "g4", label: "Café table", alt: "Breakfast spread at the café", tone: "bark" },
-  { id: "g5", label: "Bonfire evening", alt: "Guests around a bonfire under the stars", tone: "bark" },
-  { id: "g6", label: "Forest trail", alt: "Deodar forest trail near the inn", tone: "forest" },
-  { id: "g7", label: "Apple orchard", alt: "Apple orchard in Kinnaur", tone: "forest" },
-  { id: "g8", label: "Terrace view", alt: "Terrace with mountain views", tone: "teal" },
-  { id: "g9", label: "Baspa river", alt: "The Baspa river running through meadows", tone: "teal" },
-  { id: "g10", label: "Snow peaks", alt: "Snow-capped peaks of Kinner Kailash", tone: "night" },
+  { id: "g1", src: "/images/g1.jpg", label: "Valley panorama", alt: "Panorama of Rakchham and the Baspa river valley", tone: "forest" },
+  { id: "g2", src: "/images/g2.jpg", label: "Room interior", alt: "Wood-lined guest room at The Tribe Inn", tone: "cream" },
+  { id: "g3", src: "/images/g3.jpg", label: "Night sky", alt: "The Milky Way over the Sangla valley", tone: "night" },
+  { id: "g4", src: "/images/g4.jpg", label: "Café table", alt: "Breakfast spread at the café", tone: "bark" },
+  { id: "g5", src: "/images/g5.jpg", label: "Bonfire evening", alt: "Guests around a bonfire under the stars", tone: "bark" },
+  { id: "g6", src: "/images/g6.jpg", label: "Forest trail", alt: "Deodar forest trail near the inn", tone: "forest" },
+  { id: "g7", src: "/images/g7.jpg", label: "Apple orchard", alt: "Apple orchard in Kinnaur", tone: "forest" },
+  { id: "g8", src: "/images/g8.jpg", label: "Terrace view", alt: "Terrace with mountain views", tone: "teal" },
+  { id: "g9", src: "/images/g9.jpg", label: "Baspa river", alt: "The Baspa river running through meadows", tone: "teal" },
+  { id: "g10", src: "/images/g10.jpg", label: "Snow peaks", alt: "Snow-capped peaks of Kinner Kailash", tone: "night" },
 ];

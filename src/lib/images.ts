@@ -1,13 +1,15 @@
 /**
- * Media placeholder system
- * -------------------------
- * Per the brief, all photography areas are intentionally left blank and shown
- * as elegant, labelled placeholder frames rather than stock imagery.
+ * Media system
+ * ------------
+ * Every image slot is described by a `MediaPlaceholder`. When `src` is set,
+ * `components/ui/Media.tsx` renders an optimised `next/image`; when it is not,
+ * it falls back to an elegant labelled frame so a missing photo never leaves a
+ * blank hole in the layout.
  *
- * To publish real photos later, add a `src` (and optional `width`/`height`) to
- * the descriptor and update `components/ui/Media.tsx` to render next/image when
- * a `src` is present. Everything else — layout, alt text, aspect ratios — stays
- * exactly the same. Drop original files into `/assets/images` or `/public`.
+ * Images live in `/public/images` and are fetched reproducibly by
+ * `scripts/fetch-images.py`, which also writes `public/images/manifest.json`
+ * recording each file's source, licence, author and whether it depicts the
+ * real region or stands in for the property. See `/credits` for attribution.
  */
 
 export type MediaTone = "forest" | "teal" | "stone" | "cream" | "bark" | "night";

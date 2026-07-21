@@ -49,12 +49,14 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: `${siteConfig.name} — Where Mountains Become Home`,
     description: siteConfig.shortDescription,
+    // Landscape photography, not the square logo: a summary_large_image card
+    // crops a 1:1 badge badly and wastes the preview space.
     images: [
       {
-        url: "/logo-badge.png",
-        width: 600,
-        height: 600,
-        alt: `${siteConfig.name} logo`,
+        url: "/images/hero.jpg",
+        width: 2000,
+        height: 1333,
+        alt: "The Sangla valley in Kinnaur, Himachal Pradesh",
       },
     ],
   },
@@ -62,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} — Where Mountains Become Home`,
     description: siteConfig.shortDescription,
-    images: ["/logo-badge.png"],
+    images: ["/images/hero.jpg"],
   },
   // Icons are provided via the app/icon.png & app/apple-icon.png file conventions.
   manifest: "/site.webmanifest",

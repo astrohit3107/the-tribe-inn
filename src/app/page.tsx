@@ -5,6 +5,9 @@ import { WhyChooseUs } from "@/components/sections/home/WhyChooseUs";
 import { ExpeditionsPreview } from "@/components/sections/home/ExpeditionsPreview";
 import { Gallery } from "@/components/sections/home/Gallery";
 import { Testimonials } from "@/components/sections/home/Testimonials";
+import { Adventures } from "@/components/sections/rakchham/Adventures";
+import { AdventurePartner } from "@/components/sections/rakchham/AdventurePartner";
+import { NearbyAttractions } from "@/components/sections/rakchham/NearbyAttractions";
 import { Location } from "@/components/sections/Location";
 import { BookingCTA } from "@/components/sections/BookingCTA";
 
@@ -24,7 +27,10 @@ export default function HomePage() {
       />
       <About />
       <WhyChooseUs />
+      <Adventures />
+      <AdventurePartner />
       <ExpeditionsPreview />
+      <NearbyAttractions />
       <Gallery />
       <Testimonials />
       <Location />

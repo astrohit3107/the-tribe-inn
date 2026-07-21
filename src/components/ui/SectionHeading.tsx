@@ -10,6 +10,7 @@ export function SectionHeading({
   intro,
   align = "left",
   tone = "dark",
+  as = "h2",
   className,
 }: {
   eyebrow?: string;
@@ -17,9 +18,16 @@ export function SectionHeading({
   intro?: string;
   align?: "left" | "center";
   tone?: "dark" | "light";
+  /**
+   * Heading level. Defaults to h2 because most uses sit under a page's Hero
+   * h1 — but pages without a Hero must pass "h1" so the document doesn't
+   * start at h2, which breaks screen-reader navigation and SEO.
+   */
+  as?: "h1" | "h2";
   className?: string;
 }) {
   const light = tone === "light";
+  const Heading = as;
   return (
     <div
       className={cn(
@@ -43,14 +51,14 @@ export function SectionHeading({
         </Reveal>
       )}
       <Reveal delay={0.05}>
-        <h2
+        <Heading
           className={cn(
             "mt-4 font-serif text-3xl leading-[1.08] sm:text-4xl lg:text-[3.25rem]",
             light ? "text-cream-light" : "text-forest-deep",
           )}
         >
           {title}
-        </h2>
+        </Heading>
       </Reveal>
       {intro && (
         <Reveal delay={0.1}>

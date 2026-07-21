@@ -52,6 +52,7 @@ export const siteConfig = {
   // Primary navigation (header + footer quick links)
   nav: [
     { label: "Home", href: "/" },
+    { label: "Properties", href: "/properties" },
     { label: "Café", href: "/cafe" },
     { label: "Expeditions", href: "/expeditions" },
     { label: "Contact", href: "/contact" },
@@ -60,6 +61,9 @@ export const siteConfig = {
   legal: [
     { label: "Privacy Policy", href: "/privacy-policy" },
     { label: "Terms & Conditions", href: "/terms" },
+    // Required: several images are CC BY-SA and the licence obliges us to
+    // credit the photographer. This link must stay reachable.
+    { label: "Image Credits", href: "/credits" },
   ],
 } as const;
 
